@@ -27,7 +27,7 @@ public class RouteRepository implements ICrudRepository<Route, String>  {
 
         if (entity.getId() == null || entity.getId().isEmpty()) {
             this.autoIncrement++;
-            Route savedRoute = new Route(String.valueOf(this.autoIncrement), entity.getStations(), entity.getMergingStation(), entity.getDivergingStation());
+            Route savedRoute = new Route(String.valueOf(this.autoIncrement), entity.getRouteName(), entity.getStations(), entity.getMergingStation(), entity.getDivergingStation());
             routeMap.put(savedRoute.getId(), savedRoute);
             return savedRoute;
         }

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.geektrust.backend.entities.StationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-11-03T18:35:09" hostname="Anants-MacBook-Air.local" time="0.001">
+  <properties/>
+  <testcase name="testStationWithNegativeDistanceWorksInRoute()" classname="com.geektrust.backend.entities.StationTest" time="0.001"/>
+  <testcase name="testStationUsedInRouteDistance()" classname="com.geektrust.backend.entities.StationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
