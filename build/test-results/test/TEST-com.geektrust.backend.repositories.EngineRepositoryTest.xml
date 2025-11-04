@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.geektrust.backend.repositories.EngineRepositoryTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-03T18:35:09" hostname="Anants-MacBook-Air.local" time="0.002">
+<testsuite name="com.geektrust.backend.repositories.EngineRepositoryTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:29:05" hostname="Anants-MacBook-Air.local" time="0.004">
   <properties/>
-  <testcase name="shouldSaveEngine_WhenIdIsNull()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.001"/>
-  <testcase name="shouldFindEngineByTrainName_WhenEngineExists()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.0"/>
+  <testcase name="shouldSaveEngine_WhenIdIsNull()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.002"/>
+  <testcase name="shouldFindEngineByTrainName_WhenEngineExists()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.001"/>
   <testcase name="shouldInitializeWithProvidedMap()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.0"/>
   <testcase name="shouldSaveEngine_WhenIdIsProvided()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.0"/>
-  <testcase name="shouldFindEngineById_WhenEngineExists()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.0"/>
+  <testcase name="shouldFindEngineById_WhenEngineExists()" classname="com.geektrust.backend.repositories.EngineRepositoryTest" time="0.001"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

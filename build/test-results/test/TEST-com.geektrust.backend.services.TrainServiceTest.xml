@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.geektrust.backend.services.TrainServiceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:29:05" hostname="Anants-MacBook-Air.local" time="0.062">
+  <properties/>
+  <testcase name="shouldCreateTrain_WhenValidInputsProvided()" classname="com.geektrust.backend.services.TrainServiceTest" time="0.058"/>
+  <testcase name="shouldRunTillMergingStation_AndRemoveIntermediateStationBogies()" classname="com.geektrust.backend.services.TrainServiceTest" time="0.001"/>
+  <testcase name="shouldThrowRouteNotFoundException_WhenRouteNotFound()" classname="com.geektrust.backend.services.TrainServiceTest" time="0.001"/>
+  <testcase name="shouldMergeTrains_Successfully()" classname="com.geektrust.backend.services.TrainServiceTest" time="0.001"/>
+  <testcase name="shouldThrowNoEngineFoundException_WhenTrainHasNoEngine()" classname="com.geektrust.backend.services.TrainServiceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

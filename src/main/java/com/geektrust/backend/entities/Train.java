@@ -31,6 +31,15 @@ public class Train extends BaseEntity {
         return route;
     }
 
+    public Engine getEngine() { 
+        for(TrainUnit unit : trainUnits) {
+            if(unit instanceof Engine) {
+                return (Engine) unit;
+            }
+        }
+        return null;
+    }
+
     public void addTrainUnit(TrainUnit trainUnit) {
         this.trainUnits.add(trainUnit);
     }
@@ -40,6 +49,20 @@ public class Train extends BaseEntity {
             trainUnit instanceof Bogie && 
             ((Bogie) trainUnit).getStationCode().equals(stationName)
         );
+    }
+    @Override
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append(name);
+        for (TrainUnit unit : trainUnits) {
+            sb.append(" ");
+            if(unit instanceof Bogie) { 
+                sb.append(((Bogie) unit).getStationCode()); 
+            } else {
+                sb.append(unit.getName());
+            }
+        }
+        return sb.toString();
     }
 
     

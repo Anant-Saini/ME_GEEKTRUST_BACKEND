@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.geektrust.backend.entities.BogieTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-11-03T18:35:09" hostname="Anants-MacBook-Air.local" time="0.001">
+<testsuite name="com.geektrust.backend.entities.BogieTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:29:05" hostname="Anants-MacBook-Air.local" time="0.001">
   <properties/>
   <testcase name="testBogieConstructedWithIdHasId()" classname="com.geektrust.backend.entities.BogieTest" time="0.001"/>
   <testcase name="testBogieStationCodeAndTrainName()" classname="com.geektrust.backend.entities.BogieTest" time="0.0"/>

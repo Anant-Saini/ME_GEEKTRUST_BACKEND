@@ -44,9 +44,28 @@ public class Route extends BaseEntity {
                 .filter(station -> station.getStationName().equals(stationName))
                 .findFirst();
     }
+
+    public Optional<Station> getStationByCode(String stationCode) {
+        return stations.stream()
+                .filter(station -> station.getStationCode().equals(stationCode))
+                .findFirst();
+    }
     
-    public int distanceOfStationFromMergingStation(String stationName) {
-        Station station = getStationByName(stationName).orElseThrow(() -> new IllegalArgumentException("Station " + stationName + " not found on route " + routeName));
+    public int distanceOfStationFromMergingStation(String stationCode) {
+        Station station = getStationByCode(stationCode).orElseThrow(() -> new IllegalArgumentException("Station with code " + stationCode + " not found on route " + routeName));
         return Math.abs(station.getDistanceFromSource() - mergingStation.getDistanceFromSource());
+    }
+
+    @Override
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append("Route Name: ").append(routeName).append("\n");
+        sb.append("Stations: \n");
+        for (Station station : stations) {
+            sb.append(station.toString()).append("\n");     
+        }
+        sb.append("Merging Station: ").append(mergingStation.toString()).append("\n");
+        sb.append("Diverging Station: ").append(divergingStation.toString()).append("\n");
+        return sb.toString();
     }
 }

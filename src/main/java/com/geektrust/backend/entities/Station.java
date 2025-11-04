@@ -24,4 +24,10 @@ public class Station extends BaseEntity{
     public int getDistanceFromSource() {
         return distanceFromSource;
     }
+
+    @Override
+    public String toString() {
+        return "[stationName=" + stationName + ", stationCode=" + stationCode + ", distanceFromSource="
+                + Integer.toString(distanceFromSource)+ "]"; 
+    }
 }

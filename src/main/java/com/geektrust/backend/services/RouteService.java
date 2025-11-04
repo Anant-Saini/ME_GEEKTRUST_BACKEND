@@ -8,7 +8,7 @@ import java.util.List;
 
 import com.geektrust.backend.entities.Route;
 import com.geektrust.backend.entities.Station;
-import com.geektrust.backend.exceptions.NoMergingOrDivergingStationFoundOnRoute;
+import com.geektrust.backend.exceptions.NoMergingOrDivergingStationFoundOnRouteException;
 import com.geektrust.backend.repositories.RouteRepository;
 import com.geektrust.backend.repositories.StationRepository;
 
@@ -30,6 +30,7 @@ public class RouteService {
 
         try(BufferedReader br = new BufferedReader(new FileReader(filename)) ) {
             String line;
+            //file parsing begins
             while((line = br.readLine()) != null) {
                 String[] parts = line.split(",");
                 String stationName = parts[0];
@@ -47,11 +48,11 @@ public class RouteService {
                 }
             }
             if(mergingStation == null || divergingStation == null) {
-                throw new NoMergingOrDivergingStationFoundOnRoute("Both merging and diverging stations must be specified in the route file.");
+                throw new NoMergingOrDivergingStationFoundOnRouteException("Both merging and diverging stations must be specified in the route file.");
             }
 
         } catch(IOException e) {
-            e.printStackTrace();
+            throw new RuntimeException("Error reading route file: " + filename, e);
         }
         return routeRepository.save(new Route(routeName, stations, mergingStation, divergingStation));
         
