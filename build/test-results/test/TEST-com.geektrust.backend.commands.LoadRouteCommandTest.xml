@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.geektrust.backend.commands.LoadRouteCommandTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:29:05" hostname="Anants-MacBook-Air.local" time="0.02">
+<testsuite name="com.geektrust.backend.commands.LoadRouteCommandTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-05T21:32:06" hostname="Anants-MacBook-Air.local" time="0.015">
   <properties/>
-  <testcase name="execute_returnsRoute_whenRouteServiceSucceeds()" classname="com.geektrust.backend.commands.LoadRouteCommandTest" time="0.012"/>
+  <testcase name="execute_returnsRoute_whenRouteServiceSucceeds()" classname="com.geektrust.backend.commands.LoadRouteCommandTest" time="0.009"/>
   <testcase name="execute_propagatesNoMergingOrDivergingStationFoundException()" classname="com.geektrust.backend.commands.LoadRouteCommandTest" time="0.003"/>
-  <testcase name="execute_wrapsOtherExceptionsInRuntimeException()" classname="com.geektrust.backend.commands.LoadRouteCommandTest" time="0.004"/>
+  <testcase name="execute_wrapsOtherExceptionsInRuntimeException()" classname="com.geektrust.backend.commands.LoadRouteCommandTest" time="0.003"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[com.geektrust.backend.exceptions.NoMergingOrDivergingStationFoundOnRouteException: no merge/diverge
 	at com.geektrust.backend.commands.LoadRouteCommand.execute(LoadRouteCommand.java:18)

@@ -46,5 +46,11 @@ public class RouteRepository implements ICrudRepository<Route, String>  {
                 .filter(route -> route.getRouteName().equalsIgnoreCase(name))
                 .findFirst();
     }
+
+    public Optional<Route> findRouteWithStationCodeAndMergingStationCode(String stationCode, String mergingStationCode) {
+        return routeMap.values().stream()
+                .filter(route -> route.getStationByCode(stationCode).isPresent() && route.getMergingStation().getStationCode().equals(mergingStationCode))
+                .findFirst();
+    }
     
 }

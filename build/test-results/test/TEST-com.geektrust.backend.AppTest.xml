@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.geektrust.backend.AppTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:29:04" hostname="Anants-MacBook-Air.local" time="0.006">
+<testsuite name="com.geektrust.backend.AppTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-11-05T21:32:06" hostname="Anants-MacBook-Air.local" time="0.011">
   <properties/>
-  <testcase name="Application_Test()" classname="com.geektrust.backend.AppTest" time="0.006"/>
+  <testcase name="Application_Test_With_Input1()" classname="com.geektrust.backend.AppTest" time="0.01"/>
+  <testcase name="Application_Test_With_Input2()" classname="com.geektrust.backend.AppTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.geektrust.backend.repositories.TrainRepositoryTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:29:05" hostname="Anants-MacBook-Air.local" time="0.003">
+<testsuite name="com.geektrust.backend.repositories.TrainRepositoryTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-05T21:32:06" hostname="Anants-MacBook-Air.local" time="0.001">
   <properties/>
-  <testcase name="shouldSaveTrain_WhenIdIsNull()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.001"/>
+  <testcase name="shouldSaveTrain_WhenIdIsNull()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.0"/>
   <testcase name="shouldInitializeWithProvidedMap()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.0"/>
-  <testcase name="shouldFindTrainById_WhenTrainExists()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.0"/>
-  <testcase name="shouldFindTrainByName_WhenTrainExists()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.001"/>
-  <testcase name="shouldSaveTrain_WhenIdIsProvided()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.001"/>
+  <testcase name="shouldFindTrainById_WhenTrainExists()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.001"/>
+  <testcase name="shouldFindTrainByName_WhenTrainExists()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.0"/>
+  <testcase name="shouldSaveTrain_WhenIdIsProvided()" classname="com.geektrust.backend.repositories.TrainRepositoryTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

@@ -30,7 +30,7 @@ public class TrainService {
         this.routeRepository = routeRepository;
         this.bogieRepository = bogieRepository;
         this.engineRepository = engineRepository;
-        this.bogieComparator = new BogieComparator(trainRepository);
+        this.bogieComparator = new BogieComparator(trainRepository, routeRepository);
     }
 
     public Train create(String trainName, List<String> trainUnitSymbols) {

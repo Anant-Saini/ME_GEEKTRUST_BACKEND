@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.geektrust.backend.commands.MergeTrainCommandTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:29:05" hostname="Anants-MacBook-Air.local" time="0.011">
+<testsuite name="com.geektrust.backend.commands.MergeTrainCommandTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-05T21:32:06" hostname="Anants-MacBook-Air.local" time="0.01">
   <properties/>
-  <testcase name="execute_returnsMergedTrain_whenServiceSucceeds()" classname="com.geektrust.backend.commands.MergeTrainCommandTest" time="0.001"/>
+  <testcase name="execute_returnsMergedTrain_whenServiceSucceeds()" classname="com.geektrust.backend.commands.MergeTrainCommandTest" time="0.0"/>
   <testcase name="execute_propagatesNoEngineFoundException()" classname="com.geektrust.backend.commands.MergeTrainCommandTest" time="0.005"/>
-  <testcase name="execute_wrapsOtherExceptionsInRuntimeException()" classname="com.geektrust.backend.commands.MergeTrainCommandTest" time="0.005"/>
+  <testcase name="execute_wrapsOtherExceptionsInRuntimeException()" classname="com.geektrust.backend.commands.MergeTrainCommandTest" time="0.004"/>
   <system-out><![CDATA[Error merging trains: no engine
 Unexpected error merging trains: boom
 ]]></system-out>
