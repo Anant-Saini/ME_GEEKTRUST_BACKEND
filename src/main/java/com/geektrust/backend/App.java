@@ -48,7 +48,8 @@ public class App {
                 } catch (IOException e) {
                 e.printStackTrace();
 
-                } 
+                }
+                //Final Application Output 
                 Train trainA_arrival = ((RunTrainTillMergingStationCommand) commandInvoker.getCommand("RUN_TRAIN_TILL_MERGING_STATION")).execute(createdTrains.get(0));
                 System.out.println("ARRIVAL "+trainA_arrival.toString());
                 Train trainB_arrival = ((RunTrainTillMergingStationCommand) commandInvoker.getCommand("RUN_TRAIN_TILL_MERGING_STATION")).execute(createdTrains.get(1));
