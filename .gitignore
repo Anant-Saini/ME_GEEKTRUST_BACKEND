@@ -1,0 +1,70 @@
+# Gradle specific
+.gradle/
+build/
+bin/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Eclipse specific
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ IDEA specific
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# VS Code specific
+.vscode/
+*.code-workspace
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Test coverage reports
+jacoco.xml
+reports/
+coverage/
+
+# Mac OS specific
+.DS_Store
+
+# Package Files
+*.zip
+*.tar.gz
+*.rar
+
+# Local development
+application-local.properties
+
+# JVM crash logs
+hs_err_pid*
+
+# Debug logs
+*.log
+logs/
+
+# Test temp files
+test-output/
+test-reports/
+build/reports/
+build/test-results/
+
+# Ignore application generated files but keep template/sample files
+!/sample_input/*.txt
+!/src/test/java/com/geektrust/backend/resources/*.txt
+!/src/test/java/com/geektrust/backend/resources/*.csv
+!/src/main/resources/*.csv
+!/src/main/resources/application.properties
+
+# Gradle temporary files
+.gradle/
+.gradletasknamecache
