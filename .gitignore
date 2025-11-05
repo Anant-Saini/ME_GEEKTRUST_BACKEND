@@ -5,6 +5,19 @@ bin/
 !gradle/wrapper/gradle-wrapper.jar
 !gradle/wrapper/gradle-wrapper.properties
 
+# Gradle execution and cache files
+*.bin
+*.lock
+.gradle/**/executionHistory/
+.gradle/**/fileHashes/
+.gradle/**/javaCompile/
+.gradle/**/buildOutputCleanup/
+.gradle/**/gc.properties
+.gradle/**/checksums/
+.gradle/**/dependencies-accessors/
+.gradle/**/native/
+.gradle/**/kotlin-profile/
+
 # Eclipse specific
 .classpath
 .project
