@@ -28,8 +28,13 @@ public class App {
 
                 AppConfig appConfig = new AppConfig();
                 CommandInvoker commandInvoker = appConfig.getCommandInvoker();
-                ((LoadRouteCommand) commandInvoker.getCommand("LOAD_ROUTE")).execute("TRAIN_A", "src/main/resources/TrainARoute.csv");
-                ((LoadRouteCommand) commandInvoker.getCommand("LOAD_ROUTE")).execute("TRAIN_B", "src/main/resources/TrainBRoute.csv");
+                String routeAName = "TRAIN_A";
+                String routeBName = "TRAIN_B"; 
+                String routeAFileName = "TrainARoute.csv";
+                String routeBFileName = "TrainBRoute.csv"; 
+
+                ((LoadRouteCommand) commandInvoker.getCommand("LOAD_ROUTE")).execute(routeAName, routeAFileName);
+                ((LoadRouteCommand) commandInvoker.getCommand("LOAD_ROUTE")).execute(routeBName, routeBFileName);
                 List<Train> createdTrains = new ArrayList<>();
 
                 try(BufferedReader br = new BufferedReader(new FileReader(inputFilePath))) {

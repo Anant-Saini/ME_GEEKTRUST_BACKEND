@@ -20,11 +20,9 @@ public class CreateTrainCommand implements ICommand {
             return trainService.create(trainName, trainUnitSymbols);
             
         } catch (RouteNotFoundException e) {
-            e.printStackTrace();
             throw e;
             
         } catch (Exception e) {
-            e.printStackTrace();
             throw new RuntimeException("Failed to create train: " + trainName, e);
         }
         

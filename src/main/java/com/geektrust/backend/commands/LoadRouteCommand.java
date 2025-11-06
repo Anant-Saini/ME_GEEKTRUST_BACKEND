@@ -18,12 +18,12 @@ public class LoadRouteCommand implements ICommand {
             return routeService.create(routeName, filename);
             
         } catch (NoMergingOrDivergingStationFoundOnRouteException e) {
-            e.printStackTrace();
+        
             throw e;
             
         } catch (Exception e) {
-            e.printStackTrace();
-            throw new RuntimeException("Failed to load route from file: " + filename, e);
+            
+            throw new RuntimeException("Failed to load route from file: "+ filename, e);
         }
         
     }

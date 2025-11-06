@@ -65,7 +65,7 @@ public class LoadRouteCommandTest {
         // Arrange
         String routeName = "ROUTE_3";
         String filename = "ioerror.csv";
-        when(routeService.create(routeName, filename)).thenThrow(new RuntimeException("io failure"));
+        when(routeService.create(routeName, filename)).thenThrow(new RuntimeException());
 
         // Act & Assert
         RuntimeException ex = assertThrows(RuntimeException.class, () -> loadRouteCommand.execute(routeName, filename));

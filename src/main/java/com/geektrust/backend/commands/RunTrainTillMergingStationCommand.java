@@ -15,7 +15,6 @@ public class RunTrainTillMergingStationCommand implements ICommand {
         try {
             return trainService.runTillMergingStation(train);
         } catch (Exception e) {
-            e.printStackTrace();
             throw new RuntimeException("Failed to run train till merging station for train: " + train.getName(), e);
         }
     }

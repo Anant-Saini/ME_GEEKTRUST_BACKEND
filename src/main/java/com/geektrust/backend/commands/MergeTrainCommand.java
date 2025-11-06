@@ -18,11 +18,9 @@ public class MergeTrainCommand implements ICommand {
             
         } catch (NoEngineFoundException e) {
             System.out.println("Error merging trains: " + e.getMessage());
-            e.printStackTrace();
             throw e;
         } catch (Exception e) {
             System.out.println("Unexpected error merging trains: " + e.getMessage());
-            e.printStackTrace();
             throw new RuntimeException("Unexpected error merging trains", e);
         }
         

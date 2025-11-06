@@ -31,7 +31,7 @@ class AppTest {
     @Test
     public void Application_Test_With_Input1() throws Exception{
         // Arrange
-        String inputFilePath1 = "src/test/java/com/geektrust/backend/resources/testInput1.txt";
+        String inputFilePath1 = "src/test/resources/testInput1.txt";
         String expectedOutput = "ARRIVAL TRAIN_A ENGINE NDL NDL GHY NJP NGP\n" + //
                                 "ARRIVAL TRAIN_B ENGINE NJP GHY AGA BPL PTA\n" + //
                                 "DEPARTURE TRAIN_AB ENGINE ENGINE GHY GHY NJP NJP PTA NDL NDL AGA BPL NGP\n";
@@ -53,7 +53,7 @@ class AppTest {
     @Test
     public void Application_Test_With_Input2() throws Exception{
         // Arrange
-        String inputFilePath2 = "src/test/java/com/geektrust/backend/resources/testInput2.txt";
+        String inputFilePath2 = "src/test/resources/testInput2.txt";
         String expectedOutput = "ARRIVAL TRAIN_A ENGINE HYB NGP ITJ\n" + //
                                 "ARRIVAL TRAIN_B ENGINE NJP PTA\n" + //
                                 "DEPARTURE TRAIN_AB ENGINE ENGINE NJP PTA ITJ NGP\n";

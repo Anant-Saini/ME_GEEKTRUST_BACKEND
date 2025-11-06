@@ -1,8 +1,10 @@
 package com.geektrust.backend.services;
 
 import java.io.BufferedReader;
-import java.io.FileReader;
+import java.io.FileNotFoundException;
 import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -22,13 +24,21 @@ public class RouteService {
         this.stationRepository = stationRepository;
     }
 
-    public Route create(String routeName, String filename) {
+    private InputStream getInputStream(String fileName) throws FileNotFoundException {
+        InputStream fileInputStream = getClass().getClassLoader().getResourceAsStream(fileName);
+        if (fileInputStream == null) {
+            throw new FileNotFoundException("Resource file not found: "+fileName);
+        }
+        return fileInputStream;   
+    }
+
+    public Route create(String routeName, String fileName) {
 
         List<Station> stations = new ArrayList<>();
         Station mergingStation = null;
         Station divergingStation = null;
 
-        try(BufferedReader br = new BufferedReader(new FileReader(filename)) ) {
+        try(BufferedReader br = new BufferedReader(new InputStreamReader(getInputStream(fileName))) ) {
             String line;
             //file parsing begins
             while((line = br.readLine()) != null) {
@@ -51,8 +61,11 @@ public class RouteService {
                 throw new NoMergingOrDivergingStationFoundOnRouteException("Both merging and diverging stations must be specified in the route file.");
             }
 
+        } catch(FileNotFoundException e) {
+            throw new RuntimeException("Route file not found "+ fileName, e);
+        
         } catch(IOException e) {
-            throw new RuntimeException("Error reading route file: " + filename, e);
+            throw new RuntimeException("Error reading route file", e);
         }
         return routeRepository.save(new Route(routeName, stations, mergingStation, divergingStation));
         

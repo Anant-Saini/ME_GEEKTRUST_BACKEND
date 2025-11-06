@@ -39,7 +39,7 @@ public class RouteServiceTest {
     void shouldCreateRoute_WhenValidFileProvided() {
         // Arrange
         String routeName = "TRAIN_A";
-        String filename = "src/main/resources/TrainARoute.csv";
+        String filename = "TrainARoute.csv";
         Station station1 = new Station("HYB", "HYDERABAD", 0);
         Station station2 = new Station("NGP", "NAGPUR", 400);
         Station station3 = new Station("ITJ", "ITARSI", 700);
@@ -76,7 +76,7 @@ public class RouteServiceTest {
     void shouldThrowException_WhenMergingStationNotFound() {
         // Arrange
         String routeName = "TEST_TRAIN";
-        String filename = "src/test/java/com/geektrust/backend/resources/TestRouteNoMerging.csv";
+        String filename = "TestRouteNoMerging.csv";
 
         // Act & Assert
         assertThrows(NoMergingOrDivergingStationFoundOnRouteException.class, 
@@ -87,7 +87,7 @@ public class RouteServiceTest {
     void shouldThrowException_WhenDivergingStationNotFound() {
         // Arrange
         String routeName = "TEST_TRAIN";
-        String filename = "src/test/java/com/geektrust/backend/resources/TestRouteNoDiverging.csv";
+        String filename = "TestRouteNoDiverging.csv";
 
         // Act & Assert
         assertThrows(NoMergingOrDivergingStationFoundOnRouteException.class, 
